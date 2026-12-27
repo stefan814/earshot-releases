@@ -193,7 +193,7 @@ For any other client, add an HTTP MCP server with that address.
 | `earshot_get_status` | Whether a call is being recorded, which app holds the mic, health problems |
 | `earshot_list_meetings` | Recent meetings with titles, apps, times and lengths |
 | `earshot_get_transcript` | A meeting's transcript (the current one if none is given) |
-| `earshot_search_transcripts` | Search every transcript |
+| `earshot_search_transcripts` | Find who said something, in every meeting or one, even when the wording is different; shows the speaker, the time and the lines around it |
 | `earshot_get_meeting_status` | Details of the meeting in progress |
 | `earshot_get_chat` · `earshot_get_shared` | Chat messages and links shared in a call |
 | `earshot_rename_speaker` | Put a name on "Speaker 2", or list a meeting's speakers |
